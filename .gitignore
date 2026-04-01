@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Project outputs
+outputs/
+heatmaps/
+figures/
+plots/
+reports/
+
+# Data artifacts
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.feather
+*.jsonl
+*.pkl
+*.joblib
+*.pt
+*.bin
+*.ckpt
+*.h5
+*.npy
+*.npz
+
+# Corpus files / large local data
+*.conllu
+*.txt
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Hugging Face / model caches
+.cache/
+.huggingface/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
