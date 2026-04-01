@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="2.png" width="600">
+</p>
+
 # BERTimbau Attention Analysis — Experiment Notebooks
 
 Attention-based syntactic analysis of Brazilian Portuguese using BERTimbau
